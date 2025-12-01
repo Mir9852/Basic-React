@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "task": "Belajar Back End",
+      "status": true
+    },
+    {
+      "id": "2",
+      "task": "Kerjakkan tugas",
+      "status": false
+    },
+    {
+      "id": "3",
+      "task": "Explore REST API",
+      "status": true
+    }
+  ]
+}
